@@ -1,5 +1,91 @@
 {
   "NOTE": "Do NOT manually edit this file. This file is automatically updated when semantic release (release.yml) runs. Manually editing this file can break your releases and break third party tools that use this file.",
-  "version": "0.0.0",
-  "patches": []
+  "version": "1.0.0-dev.1",
+  "patches": [
+    {
+      "name": "GmsCore support",
+      "description": "Integrates MicroG-RE (GmsCore) dependency checks, spoofing metadata, and optional side-by-side package cloning for Flow.",
+      "default": true,
+      "category": "Misc",
+      "compatiblePackages": [
+        {
+          "packageName": "io.github.aedev.flow",
+          "name": "Flow",
+          "description": null,
+          "apkFileType": "APK",
+          "appIconColor": "#0F0F0F",
+          "signatures": [
+            "4322294ed4caa2d4294140095818080ffe8acc1fbe3cdc76107df45c5286be40"
+          ],
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "3.0.5",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            },
+            {
+              "version": null,
+              "versionCodes": null,
+              "isExperimental": true,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "key": "packageName",
+          "title": "Package name",
+          "description": "Package name for the patched Flow APK. Keep default for side-by-side install or use io.github.aedev.flow for in-place install.",
+          "required": true,
+          "type": "java.lang.String (Kotlin reflection is not available)",
+          "default": "com.vishwas09hmh.flow",
+          "values": {
+            "Default (side-by-side)": "com.vishwas09hmh.flow",
+            "Original (in-place)": "io.github.aedev.flow"
+          }
+        }
+      ]
+    },
+    {
+      "name": "MicroG-RE YouTube OAuth",
+      "description": "Experimental: links a MicroG-RE or Google account via AccountManager and injects Bearer OAuth tokens into login-capable InnerTube requests. Flow's local Room DB has no YouTube cloud sync UI.",
+      "default": false,
+      "category": "Misc",
+      "compatiblePackages": [
+        {
+          "packageName": "io.github.aedev.flow",
+          "name": "Flow",
+          "description": null,
+          "apkFileType": "APK",
+          "appIconColor": "#0F0F0F",
+          "signatures": [
+            "4322294ed4caa2d4294140095818080ffe8acc1fbe3cdc76107df45c5286be40"
+          ],
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "3.0.5",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            },
+            {
+              "version": null,
+              "versionCodes": null,
+              "isExperimental": true,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    }
+  ]
 }
