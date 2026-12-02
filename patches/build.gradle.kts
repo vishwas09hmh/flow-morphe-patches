@@ -10,17 +10,16 @@ plugins {
     alias(libs.plugins.animalsniffer)
 }
 
-group = "app.template"
+group = "com.vishwas09hmh.morphe.flow"
 
 patches {
-    // TODO: Update this section with your project details.
     about {
-        name = "UserXYZ Patches"
-        description = "Patches for apps I like"
-        source = "git@github.com:UserXYZ/morphe-patches.git"
-        author = "Awesome dev"
-        contact = "na"
-        website = "na"
+        name = "Flow Morphe Patches (vishwas09hmh)"
+        description = "Morphe patches for Flow (Flow-Tube/Flow) adding MicroG-RE / GmsCore support."
+        source = "https://github.com/vishwas09hmh/flow-morphe-patches"
+        author = "vishwas09hmh"
+        contact = "https://github.com/vishwas09hmh/flow-morphe-patches/issues"
+        website = "https://github.com/vishwas09hmh/flow-morphe-patches"
         license = "GPLv3"
     }
 }

@@ -3,5 +3,9 @@ extension {
 }
 
 android {
-    namespace = "app.template.extension"
+    namespace = "com.vishwas09hmh.flow.extension"
+
+    defaultConfig {
+        minSdk = 26
+    }
 }
